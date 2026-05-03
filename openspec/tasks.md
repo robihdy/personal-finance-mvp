@@ -7,7 +7,7 @@ Tasks are grouped by phase. Each task is implementation-sized (1–3 days). Numb
 - [x] 1.1 Initialize Rails 8 application with PostgreSQL, Tailwind CSS, Hotwire (Turbo + Stimulus), import maps
 - [x] 1.2 Configure Solid Queue (background jobs), Solid Cache, Solid Cable
 - [x] 1.3 Install `pgvector` PostgreSQL extension and migration
-- [ ] 1.4 Set up RSpec, FactoryBot, SimpleCov, RuboCop, Brakeman, bundler-audit in CI
+- [x] 1.4 Set up RSpec, FactoryBot, SimpleCov, RuboCop, Brakeman, bundler-audit in CI
 - [ ] 1.5 Configure Sentry (or Honeybadger) for error reporting and Lograge for structured logs
 - [ ] 1.6 Set up Active Storage with S3-compatible backend (Cloudflare R2 in production, MinIO locally)
 - [ ] 1.7 Add `money-rails`, `pundit`, `pagy`, `chartkick`, `groupdate`, `view_component` gems
