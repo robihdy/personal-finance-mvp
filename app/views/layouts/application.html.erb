@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="id" class="h-full">
   <head>
     <title><%= content_for(:title) || "Uangsehat" %></title>
     <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -7,24 +7,42 @@
     <meta name="mobile-web-app-capable" content="yes">
     <%= csrf_meta_tags %>
     <%= csp_meta_tag %>
-
     <%= yield :head %>
-
-    <%# Enable PWA manifest for installable apps (make sure to enable in config/routes.rb too!) %>
-    <%#= tag.link rel: "manifest", href: pwa_manifest_path(format: :json) %>
-
     <link rel="icon" href="/icon.png" type="image/png">
     <link rel="icon" href="/icon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="/icon.png">
-
-    <%# Includes all stylesheet files in app/assets/stylesheets %>
     <%= stylesheet_link_tag :app, "data-turbo-track": "reload" %>
     <%= javascript_importmap_tags %>
   </head>
 
-  <body>
-    <main class="container mx-auto mt-28 px-5 flex">
-      <%= yield %>
-    </main>
+  <body class="h-full bg-muted text-gray-900 antialiased">
+    <%= render "shared/navigation" %>
+
+    <%# Main content — offset by sidebar on large screens %>
+    <div class="lg:pl-[var(--spacing-sidebar)] flex flex-col min-h-full">
+      <%# Mobile top-bar spacer %>
+      <div class="h-14 lg:hidden shrink-0"></div>
+
+      <%# Page header area (filled via content_for :header) %>
+      <% if content_for?(:header) %>
+        <div class="border-b border-border bg-white">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+            <%= yield :header %>
+          </div>
+        </div>
+      <% end %>
+
+      <%# Flash messages %>
+      <% if flash.any? %>
+        <div class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 pt-4 space-y-2">
+          <%= render "shared/flash" %>
+        </div>
+      <% end %>
+
+      <%# Page body %>
+      <main class="flex-1 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-6">
+        <%= yield %>
+      </main>
+    </div>
   </body>
 </html>
