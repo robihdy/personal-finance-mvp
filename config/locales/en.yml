@@ -29,3 +29,5 @@
 
 en:
   hello: "Hello world"
+  errors:
+    not_authorized: "You are not authorized to perform this action."

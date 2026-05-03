@@ -36,6 +36,14 @@ gem "bootsnap", require: false
 # S3-compatible object storage (Cloudflare R2 + MinIO)
 gem "aws-sdk-s3", require: false
 
+# Domain gems
+gem "money-rails"        # currency-safe arithmetic, stores amounts as bigint minor units
+gem "pundit"             # authorization policies
+gem "pagy"               # fast pagination
+gem "chartkick"          # chart helpers (uses Chart.js via CDN)
+gem "groupdate"          # group queries by time period
+gem "view_component"     # encapsulated UI components
+
 # Error reporting
 gem "sentry-ruby"
 gem "sentry-rails"
