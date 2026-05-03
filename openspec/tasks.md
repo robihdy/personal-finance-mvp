@@ -8,7 +8,7 @@ Tasks are grouped by phase. Each task is implementation-sized (1–3 days). Numb
 - [x] 1.2 Configure Solid Queue (background jobs), Solid Cache, Solid Cable
 - [x] 1.3 Install `pgvector` PostgreSQL extension and migration
 - [x] 1.4 Set up RSpec, FactoryBot, SimpleCov, RuboCop, Brakeman, bundler-audit in CI
-- [ ] 1.5 Configure Sentry (or Honeybadger) for error reporting and Lograge for structured logs
+- [x] 1.5 Configure Sentry (or Honeybadger) for error reporting and Lograge for structured logs
 - [ ] 1.6 Set up Active Storage with S3-compatible backend (Cloudflare R2 in production, MinIO locally)
 - [ ] 1.7 Add `money-rails`, `pundit`, `pagy`, `chartkick`, `groupdate`, `view_component` gems
 - [ ] 1.8 Define base layout, navigation shell, design tokens (colors, type scale, spacing)

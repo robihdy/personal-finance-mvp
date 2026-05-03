@@ -33,6 +33,13 @@ gem "solid_cable"
 # Reduces boot times through caching; required in config/boot.rb
 gem "bootsnap", require: false
 
+# Error reporting
+gem "sentry-ruby"
+gem "sentry-rails"
+
+# Structured logging
+gem "lograge"
+
 # Deploy this application anywhere as a Docker container [https://kamal-deploy.org]
 gem "kamal", require: false
 
