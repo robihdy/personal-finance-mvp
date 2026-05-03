@@ -1,6 +1,4 @@
 module ApplicationHelper
-  include Pagy::Frontend
-
   def nav_link_to(label, path, icon: nil)
     active = current_page?(path)
     link_to path,

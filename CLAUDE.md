@@ -62,6 +62,7 @@ bin/jobs                       # or: bundle exec rake solid_queue:start
 - **PostgreSQL 16+** with `pgvector` — single store for relational, full-text (`pg_trgm`), and vector workloads
 - **money-rails** — all amounts stored as `bigint` minor units (sen) with a paired `currency text` column; never floats
 - **Pundit** — every controller action scoped by `current_user`; no cross-user data in MVP
+- **Pagy** — v43 dropped `Pagy::Frontend`/`Pagy::Backend` modules; use object API, pass `limit:` per call
 - **Active Storage** → Cloudflare R2 in production, MinIO locally
 - **Kamal 2** for deployment to a single VPS
 
