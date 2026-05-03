@@ -15,6 +15,19 @@ eval "$(mise activate bash)"   # or zsh
 export PATH="/opt/homebrew/opt/postgresql@16/bin:$PATH"
 ```
 
+## Local object storage (MinIO)
+
+Active Storage uses MinIO locally when `MINIO_ENDPOINT` is set. Start it with Docker:
+
+```bash
+docker run -p 9000:9000 -p 9001:9001 \
+  -e MINIO_ROOT_USER=minioadmin \
+  -e MINIO_ROOT_PASSWORD=minioadmin \
+  quay.io/minio/minio server /data --console-address ":9001"
+```
+
+Then create the bucket at `http://localhost:9001` (login: minioadmin/minioadmin) and set `MINIO_ENDPOINT=http://localhost:9000` in your shell. Without this env var the app falls back to local disk storage.
+
 ## Commands
 
 ```bash

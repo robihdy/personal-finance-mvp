@@ -33,6 +33,9 @@ gem "solid_cable"
 # Reduces boot times through caching; required in config/boot.rb
 gem "bootsnap", require: false
 
+# S3-compatible object storage (Cloudflare R2 + MinIO)
+gem "aws-sdk-s3", require: false
+
 # Error reporting
 gem "sentry-ruby"
 gem "sentry-rails"
